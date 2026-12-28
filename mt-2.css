@@ -1,0 +1,52 @@
+body {
+    font-family: arial;
+    margin: 20px 40px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.box {
+    border: 2px solid rgb(186, 180, 180);
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.item {
+    background-color: #2a3694;
+    color: white;
+    width: 120px;
+    height: 22px;
+    padding: 10px;
+}
+
+.block {
+    background-color: lavender;
+}
+
+.block .item {
+    display: block;
+    margin-top: 3px;
+}
+
+.inline {
+    background-color: honeydew;
+}
+
+.inline .item {
+    display: inline;
+    padding: 8px;
+}
+
+.inlineblock {
+    background-color: #fae8e8;
+}
+
+.inlineblock .item {
+    display: inline-block;
+}
+
+p {
+    font-size: 12px;
+}
